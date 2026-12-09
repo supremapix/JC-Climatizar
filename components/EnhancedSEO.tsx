@@ -29,7 +29,7 @@ const EnhancedSEO: React.FC<EnhancedSEOProps> = ({
   service,
   noIndex = false,
 }) => {
-  const siteUrl = 'https://jcclimatizar.pro';
+  const siteUrl = 'https://www.jcclimatizar.pro';
   const fullUrl = `${siteUrl}${canonicalUrl}`;
   const fullImageUrl = image.startsWith('http') ? image : `${siteUrl}${image}`;
   const fullTitle = `${title} | JC Climatizar`;
